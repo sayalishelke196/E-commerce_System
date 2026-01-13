@@ -1,0 +1,12 @@
+| Product ID | Name                         | Category    | Price (₹) | Discount (%) | Final Price (₹) |
+| ---------- | ---------------------------- | ----------- | --------- | ------------ | --------------- |
+| E001       | Smartphone X                 | Electronics | 50,000    | 10           | 45,000          |
+| E002       | Laptop Pro                   | Electronics | 75,000    | 10           | 67,500          |
+| E003       | Wireless Earbuds             | Electronics | 3,500     | 10           | 3,150           |
+| C001       | Cotton T-Shirt               | Clothing    | 1,200     | 15           | 1,020           |
+| C002       | Jeans Slim Fit               | Clothing    | 2,500     | 15           | 2,125           |
+| C003       | Hoodie Sweatshirt            | Clothing    | 1,800     | 15           | 1,530           |
+| B001       | Java Programming             | Book        | 800       | 10           | 720             |
+| B002       | Python Essentials            | Book        | 950       | 10           | 855             |
+| B003       | Data Structures & Algorithms | Book        | 1,200     | 10           | 1,080           |
+| B004       | Web Development Guide        | Book        | 700       | 10           | 630             |
